@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathy Duck Privacy Policy</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Karla:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap');
+
+  :root {
+    color-scheme: light dark;
+    --bg: #fbf7ef;
+    --surface: #ffffff;
+    --surface-soft: #eaf4fb;
+    --text: #1f2a37;
+    --text-muted: #5b6b7a;
+    --border: #e6ddc8;
+    --accent: #e2932e;
+    --accent-ink: #8a5518;
+    --rule: #d8cdae;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #191510;
+      --surface: #211c15;
+      --surface-soft: #17232b;
+      --text: #efe7d8;
+      --text-muted: #ab9f8a;
+      --border: #3a3226;
+      --accent: #eda746;
+      --accent-ink: #f6cf95;
+      --rule: #40372a;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body { margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Karla', ui-sans-serif, system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  img { max-width: 100%; }
+
+  .page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 6rem;
+  }
+
+  .masthead {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .duck-mark {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    flex: none;
+  }
+
+  .masthead-text .app-name {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+  }
+
+  .masthead-text .doc-label {
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(2rem, 5vw, 2.6rem);
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+    margin: 0 0 0.6rem;
+  }
+
+  .effective-date {
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin: 0 0 2.75rem;
+  }
+
+  .summary {
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.5rem 1.6rem;
+    margin-bottom: 3rem;
+  }
+
+  .summary-eyebrow {
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent-ink);
+    margin: 0 0 0.75rem;
+  }
+
+  .summary ul {
+    margin: 0;
+    padding-left: 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .summary li {
+    max-width: 62ch;
+  }
+
+  .summary strong { font-weight: 700; }
+
+  section {
+    padding: 2.1rem 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  section:first-of-type { border-top: none; padding-top: 0; }
+
+  h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+    font-size: 1.35rem;
+    letter-spacing: -0.005em;
+    margin: 0 0 0.9rem;
+    padding-left: 0.85rem;
+    border-left: 3px solid var(--accent);
+  }
+
+  section > p, section > ul {
+    max-width: 65ch;
+  }
+
+  p { margin: 0 0 1rem; color: var(--text); }
+  p:last-child { margin-bottom: 0; }
+
+  ul.plain {
+    margin: 0 0 1rem;
+    padding-left: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  ul.plain:last-child { margin-bottom: 0; }
+
+  a { color: var(--accent-ink); text-decoration-color: var(--border); text-underline-offset: 2px; }
+  a:hover { text-decoration-color: currentColor; }
+
+  .contact-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.25rem 1.4rem;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    row-gap: 0.5rem;
+    column-gap: 1rem;
+    font-size: 0.95rem;
+  }
+
+  .contact-card dt {
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    align-self: center;
+  }
+
+  .contact-card dd { margin: 0; align-self: center; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    font-size: 0.82rem;
+    color: var(--text-muted);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .page { animation: rise 0.5s ease-out; }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="masthead">
+    <div class="duck-mark" aria-hidden="true">🦆</div>
+    <div class="masthead-text">
+      <div class="app-name">Mathy Duck</div>
+      <div class="doc-label">Legal · Privacy</div>
+    </div>
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <p class="effective-date">Effective September 6, 2026</p>
+
+  <div class="summary">
+    <p class="summary-eyebrow">Plain-language summary</p>
+    <ul>
+      <li><strong>We don't collect personal information.</strong> Mathy Duck has no account, no sign-in, and no internet connection required to play.</li>
+      <li><strong>Everything stays on the device.</strong> Your child's duck color, coins, and level progress are saved locally and never sent to us or anyone else.</li>
+      <li><strong>Made with kids in mind.</strong> There is no chat, no user-generated content, and no way for players to contact one another.</li>
+      <li><strong>This may change if we add advertising.</strong> If that happens, this page will be updated first, and any ads shown to children will follow child-directed, non-personalized settings — see "Advertising" below.</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2>Who we are</h2>
+    <p>Mathy Duck is a math practice game for children, developed by an individual developer, Cemil Alaeddin Saatci ("we," "us"). This policy explains what happens to information when you or your child use the app, available on the App Store and Google Play.</p>
+  </section>
+
+  <section>
+    <h2>Information we collect</h2>
+    <p>Mathy Duck does not require registration and does not collect personally identifiable information. The app stores the following data locally on the device only, using standard on-device storage:</p>
+    <ul class="plain">
+      <li>Chosen duck color and equipped cosmetic items</li>
+      <li>Coins earned and level completion progress</li>
+      <li>Selected app language</li>
+    </ul>
+    <p>None of this data leaves the device, is linked to an identity, or is transmitted to us or any third party. Uninstalling the app permanently deletes it.</p>
+  </section>
+
+  <section>
+    <h2>Children's privacy</h2>
+    <p>Mathy Duck is designed for children and their families. We do not knowingly collect personal information from children, and the app has no features — chat, profiles, friend lists, or public leaderboards — that would let a child share information with us, with the developer, or with other players.</p>
+    <p>If we ever introduce features that involve data collection appropriate for a children's app, we will update this policy in advance and design those features to comply with applicable children's privacy laws, including COPPA and GDPR-K.</p>
+  </section>
+
+  <section>
+    <h2>Advertising</h2>
+    <p>Mathy Duck does not currently show advertisements. If advertising is added in a future update — for example through Google AdMob — it will be configured for child-directed treatment: contextual, non-personalized ads only, with no behavioral tracking or ad profiles built from app activity. This policy will be revised to reflect that change, with the ad provider named here, before the update is released.</p>
+  </section>
+
+  <section>
+    <h2>Third-party services</h2>
+    <p>Mathy Duck does not currently integrate any third-party analytics, tracking, or advertising software development kits (SDKs). Should this change, this section will list each service used and what it collects.</p>
+  </section>
+
+  <section>
+    <h2>Data security</h2>
+    <p>Because gameplay data is stored only on your device and never transmitted, there is no server-side database of player information to secure or breach. Standard iOS and Android app sandboxing protects this data from other apps on the device.</p>
+  </section>
+
+  <section>
+    <h2>Your choices</h2>
+    <p>Since all data lives on your device, you are always in control of it:</p>
+    <ul class="plain">
+      <li>Uninstalling the app removes all stored progress and preferences.</li>
+      <li>No account exists to delete, because none is created.</li>
+      <li>Parents or guardians with questions about a child's use of the app can contact us using the details below.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy as the app evolves — for instance, if advertising or new features are introduced. The "Effective" date at the top will change whenever we do, and material changes affecting children's data will be communicated through the app's release notes.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Questions about this policy or how Mathy Duck handles data can be sent here:</p>
+    <dl class="contact-card">
+      <dt>Developer</dt>
+      <dd>Cemil Alaeddin Saatci</dd>
+      <dt>Email</dt>
+      <dd><a href="mailto:cascascascasgley@gmail.com">cascascascasgley@gmail.com</a></dd>
+      <dt>App</dt>
+      <dd>Mathy Duck (com.cemilsaatci.mathyduck)</dd>
+    </dl>
+  </section>
+
+  <footer>
+    © 2026 Cemil Alaeddin Saatci. This policy applies to the Mathy Duck app on iOS and Android.
+  </footer>
+</div>
+</body>
+</html>
